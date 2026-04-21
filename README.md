@@ -8,11 +8,11 @@ This repository contains isolated loose-file mods for Command and Conquer Genera
 
 Location: `mods/SmallerUnitsLooseOverride`
 
-This mod adds a loose override file for smaller infantry, civilians, and selected light vehicles.
+This mod adds a loose override file for smaller infantry, civilians, and selected light vehicles across all playable factions.
 
 Included gameplay changes:
 - Infantry and civilians scaled to `0.80` with reduced cylinder geometry.
-- Humvee, Ambulance, Technical, Rocket Buggy, and Radar Van scaled to `0.90` with reduced box geometry.
+- Humvee, Ambulance, Technical, Quad Cannon, Rocket Buggy, Radar Van, and Troop Crawler scaled to `0.90` with reduced box geometry.
 
 Install:
 1. Start from a clean Generals install.

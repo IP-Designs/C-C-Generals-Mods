@@ -15,5 +15,5 @@ Copy everything inside `game-root/` into the Generals install directory.
 
 The staged payload was validated locally by confirming:
 - the object override file exists in `Data/Ini/Object`
-- the file contains 27 object overrides
+- the file contains 29 object overrides
 - the original working install contained Bloody Steel markers, so this repo copy is the isolated backup
